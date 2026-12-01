@@ -1,0 +1,6 @@
+{
+  "name": "ระบบยืม-คืนอุปกรณ์ IT วิทยาลัยการอาชีพวิเชียรบุรี",
+  "description": "ระบบบริหารจัดการการยืม-คืนอุปกรณ์สารสนเทศ ครุภัณฑ์ IT พร้อมระบบอนุมัติ ตรวจรับคืน QR Code และรายงาน สำหรับวิทยาลัยการอาชีพวิเชียรบุรี",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
